@@ -1,0 +1,26 @@
+{
+  "title": "Case 4: AI Ethics",
+  "subtitle": "An Ethical Approach to Automated Essay Scoring",
+  "members": [
+    [
+      "Mohamed Gomaa",
+      "000000",
+      "mohamed.gomaa@tu-dortmund.de"
+    ],
+    [
+      "Ahmed Farag",
+      "000000",
+      "ahmed.farag@tu-dortmund.de"
+    ],
+    [
+      "Ahmed Abdelrazek",
+      "000000",
+      "ahmed.abdelrazek@tu-dortmund.de"
+    ]
+  ],
+  "course": "Advanced Enterprise Computing: Management of AI",
+  "term": "WS 26/27",
+  "lecturer": "Prof. Dr. Christian Janiesch",
+  "instructor": "Seyyid Ahmed Ciftci",
+  "repo": "https://github.com/Advanced-Enterprise-Computing/case4-ai-ethics"
+}
