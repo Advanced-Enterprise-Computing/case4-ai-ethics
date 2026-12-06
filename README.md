@@ -16,6 +16,7 @@ Can a machine help mark exam essays without people ending up serving the machine
 | `report/task_2.md` | Task 2: the five steps of the framework |
 | `report/img/` | Figures |
 | `tools/report_pdf/` | Builds the report PDF from the Markdown files |
+| `tools/figures/` | Draws the report figures |
 | `PROJECT.md` | Plan, roles and writing rules |
 | `progress/` | One progress file per person |
 
